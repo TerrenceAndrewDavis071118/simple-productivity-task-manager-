@@ -185,6 +185,16 @@ if [ -f "${STAGE_DIR}/lib/gdk-pixbuf-2.0/2.10.0/loaders.cache" ]; then
     sed -i '/^# LoaderDir/d' "${STAGE_DIR}/lib/gdk-pixbuf-2.0/2.10.0/loaders.cache" 2>/dev/null || true
 fi
 
+# 7b. Bundle GTK4 settings.ini for consistent dark theme, Adwaita icons & overlay scrollbars
+mkdir -p "${STAGE_DIR}/etc/gtk-4.0"
+cat << 'EOF' > "${STAGE_DIR}/etc/gtk-4.0/settings.ini"
+[Settings]
+gtk-application-prefer-dark-theme=1
+gtk-theme-name=Default
+gtk-icon-theme-name=Adwaita
+gtk-overlay-scrolling=1
+EOF
+
 # 8. Create ZIP archive
 ABS_ZIP_FILE="$(cd "${DIST_DIR}" && pwd)/$(basename "${ZIP_FILE}")"
 rm -f "${ABS_ZIP_FILE}"

@@ -2306,7 +2306,8 @@ static void build_window(AppState* s) {
     if (gtk_settings) {
         g_object_set(gtk_settings,
             "gtk-application-prefer-dark-theme", TRUE,
-            "gtk-theme-name", "Adwaita:dark",
+            "gtk-theme-name", "Default",
+            "gtk-icon-theme-name", "Adwaita",
             nullptr);
     }
 
@@ -2321,7 +2322,11 @@ static void build_window(AppState* s) {
     gtk_window_set_title(GTK_WINDOW(s->window), "Task Killer");
     gtk_window_set_default_size(GTK_WINDOW(s->window), 920, 620);
     gtk_widget_set_size_request(s->window, 640, 480);
+#ifdef _WIN32
+    gtk_window_set_hide_on_close(GTK_WINDOW(s->window), FALSE);
+#else
     gtk_window_set_hide_on_close(GTK_WINDOW(s->window), TRUE);
+#endif
 
     GtkGesture* win_click = gtk_gesture_click_new();
     gtk_event_controller_set_propagation_phase(GTK_EVENT_CONTROLLER(win_click), GTK_PHASE_CAPTURE);

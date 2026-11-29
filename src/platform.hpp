@@ -78,6 +78,10 @@ inline bool setup_windows_environment(const wchar_t* app_name = L"Task Killer") 
     if (exe.empty()) return true;
     auto dir = exe.parent_path();
 
+    // 0. Ensure CWD matches executable directory so relative loaders.cache and assets always resolve
+    SetCurrentDirectoryW(dir.wstring().c_str());
+    g_setenv("GTK_OVERLAY_SCROLLING", "1", TRUE);
+
     // 1. Prepend application directory to PATH so child processes & helper binaries find DLLs
     std::wstring cur_path;
     DWORD len = GetEnvironmentVariableW(L"PATH", nullptr, 0);

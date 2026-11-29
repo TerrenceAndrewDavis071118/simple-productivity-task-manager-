@@ -757,6 +757,47 @@ button.tk-side-close:hover {
     background-color: #2C2C2E;
     color: #F5F5F7;
 }
+
+/* Unified Dark Overlay Scrollbars, Tooltips & Dialogs across Linux and Windows */
+scrollbar {
+    background-color: transparent;
+    border: none;
+}
+
+scrollbar > range > trough {
+    background-color: transparent;
+    border: none;
+    margin: 2px;
+}
+
+scrollbar > range > trough > slider {
+    background-color: rgba(255, 255, 255, 0.18);
+    border: none;
+    border-radius: 999px;
+    min-width: 5px;
+    min-height: 24px;
+    transition: background-color 140ms ease;
+}
+
+scrollbar > range > trough > slider:hover {
+    background-color: rgba(255, 255, 255, 0.34);
+}
+
+tooltip,
+tooltip.background {
+    background-color: #1C1C22;
+    color: #F5F5F7;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 8px;
+    padding: 4px 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+window.dialog,
+messagedialog {
+    background-color: #16161C;
+    color: #F5F5F7;
+}
 )CSS";
 
 } // namespace tk

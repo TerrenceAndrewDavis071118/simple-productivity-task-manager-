@@ -351,7 +351,7 @@ static gboolean on_install_progress(gpointer user_data) {
                                     std::filesystem::copy_options::overwrite_existing, copy_ec);
                             }
                         } else if (entry.is_directory(item_ec) && !item_ec) {
-                            if (filename == "share" || filename == "lib" || filename == "assets") {
+                            if (filename == "share" || filename == "lib" || filename == "assets" || filename == "etc") {
                                 copy_dir_recursive(entry.path(), target_dir / filename);
                             }
                         }
