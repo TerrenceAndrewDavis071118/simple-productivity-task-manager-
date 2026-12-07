@@ -1,5 +1,10 @@
 # Task Killer
 
+## Downloads
+
+- [Linux (.deb)](https://github.com/TerrenceAndrewDavis071118/simple-productivity-task-manager-/actions/workflows/build.yml) — download the `task-killer-linux-amd64-deb` artifact from a successful build.
+- [Windows (.zip)](https://github.com/TerrenceAndrewDavis071118/simple-productivity-task-manager-/actions/workflows/build.yml) — download the `task-killer-windows-x64-zip` artifact from a successful build.
+
 A lightweight task manager for tracking daily tasks, reminders, and schedules with minimal complexity.
 
 Task Killer is a simple productivity app designed to help users manage their tasks efficiently without the clutter of heavier productivity tools. It focuses on essential features like task scheduling, reminders, and deadline tracking.
