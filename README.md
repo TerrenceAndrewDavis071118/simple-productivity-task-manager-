@@ -4,6 +4,7 @@
 
 - [Linux (.deb)](https://github.com/TerrenceAndrewDavis071118/simple-productivity-task-manager-/actions/workflows/build.yml) — download the `task-killer-linux-amd64-deb` artifact from a successful build.
 - [Windows (.zip)](https://github.com/TerrenceAndrewDavis071118/simple-productivity-task-manager-/actions/workflows/build.yml) — download the `task-killer-windows-x64-zip` artifact from a successful build.
+- **Android (.apk)** — *Coming soon* (Android version is currently under development).
 
 A lightweight task manager for tracking daily tasks, reminders, and schedules with minimal complexity.
 
