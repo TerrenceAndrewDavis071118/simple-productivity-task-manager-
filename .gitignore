@@ -14,3 +14,6 @@ dist/
 *~
 .xdp-*
 *.aup3*
+
+# Agent configuration and resources
+.agents/
